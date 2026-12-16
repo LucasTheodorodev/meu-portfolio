@@ -9,11 +9,4 @@ export const projects: Project[] = [
     technologies: ["React", "TypeScript", "Vite"],
     repoUrl: "https://github.com/LucasTheodorodev/meu-portfolio",
   },
-  {
-    id: 2,
-    title: "Lista de Tarefas",
-    description: "App de tarefas com React e TypeScript.",
-    technologies: ["React", "TypeScript"],
-    repoUrl: "https://github.com/LucasTheodorodev/todo-app",
-  },
 ];
