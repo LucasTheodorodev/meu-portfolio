@@ -1,8 +1,16 @@
+import { Hero } from "./sections/Hero";
+import { About } from "./sections/About";
+import { Projects } from "./sections/Projects";
+import { Contact } from "./sections/Contact";
+
+// O App só compõe as seções, na ordem em que aparecem na página
 export default function App() {
   return (
     <main>
-      <h1>Seu Nome - Desenvolvedor React</h1>
-      <p>Meu portfólio está no ar (localmente)!</p>
+      <Hero />
+      <About />
+      <Projects />
+      <Contact />
     </main>
   );
 }
