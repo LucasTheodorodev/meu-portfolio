@@ -1,16 +1,16 @@
 import type { ReactNode } from "react";
+import styles from "./Section.module.css"; // importa os estilos como um objeto
 
 interface SectionProps {
-  id: string; // usado depois para links de navegação (#projects)
+  id: string;
   title: string;
-  children: ReactNode; // qualquer conteúdo colocado dentro da seção
+  children: ReactNode;
 }
 
-// Padroniza o título e a estrutura de todas as seções
 export function Section({ id, title, children }: SectionProps) {
   return (
-    <section id={id}>
-      <h2>{title}</h2>
+    <section id={id} className={styles.section}>
+      <h2 className={styles.title}>{title}</h2>
       {children}
     </section>
   );

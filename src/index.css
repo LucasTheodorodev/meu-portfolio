@@ -1,22 +1,43 @@
-/* Reset básico: faz padding/borda contarem dentro da largura do elemento */
+/* Variáveis globais: mude a aparência do site inteiro mexendo só aqui */
+:root {
+  --color-bg: #16171d;
+  --color-surface: #1f2029;
+  --color-border: #2e303a;
+  --color-text: #f3f4f6;
+  --color-muted: #9ca3af;
+  --color-accent: #8ab4ff;
+
+  --radius: 12px;
+  --max-width: 960px;
+}
+
+/* Reset: padding e borda passam a contar dentro da largura do elemento */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
-/* Estilo global da página */
 body {
-  margin: 0; /* remove a margem padrão do navegador */
+  margin: 0;
   font-family: system-ui, sans-serif;
-  background-color: #16171d;
-  color: #f3f4f6;
-  line-height: 1.5;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
 }
 
 /* Centraliza o conteúdo e limita a largura em telas grandes */
 main {
-  max-width: 960px;
+  max-width: var(--max-width);
   margin: 0 auto;
-  padding: 2rem 1rem;
+  padding: 2rem 1rem; /* 1rem nas laterais evita colar na borda no celular */
+}
+
+/* Links legíveis no fundo escuro */
+a {
+  color: var(--color-accent);
+}
+
+a:hover {
+  text-decoration: none;
 }

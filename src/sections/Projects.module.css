@@ -1,0 +1,6 @@
+.grid {
+  display: grid;
+  /* Cria quantas colunas de pelo menos 280px couberem na tela */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
