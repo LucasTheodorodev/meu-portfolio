@@ -1,10 +1,11 @@
 import { Section } from "../components/Section";
 import { profile } from "../data/profile";
+import styles from "./Contact.module.css";
 
 export function Contact() {
   return (
     <Section id="contact" title="Contato">
-      <ul>
+      <ul className={styles.list}>
         <li>
           <a href={profile.githubUrl} target="_blank" rel="noreferrer">
             GitHub

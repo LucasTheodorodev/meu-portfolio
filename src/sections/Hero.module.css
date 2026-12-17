@@ -1,0 +1,49 @@
+.hero {
+  padding: 4rem 0 3rem;
+}
+
+.name {
+  margin: 0;
+  /* clamp(mínimo, ideal, máximo): o tamanho se adapta à largura da tela */
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  line-height: 1.1;
+}
+
+.role {
+  margin: 0.5rem 0 1rem;
+  font-size: 1.25rem;
+  color: var(--color-accent);
+}
+
+.summary {
+  max-width: 55ch; /* limita a linha a ~55 caracteres: leitura mais confortável */
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.primary,
+.secondary {
+  padding: 0.7rem 1.2rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: var(--radius);
+}
+
+/* Botão principal: preenchido */
+.primary {
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+}
+
+/* Botão secundário: só contorno */
+.secondary {
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}

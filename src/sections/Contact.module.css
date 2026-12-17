@@ -1,0 +1,8 @@
+.list {
+  display: flex;
+  flex-wrap: wrap; /* no celular, quebra para a linha de baixo */
+  gap: 1rem 2rem; /* 1rem entre linhas, 2rem entre colunas */
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
