@@ -1,49 +1,50 @@
+/* Base (celular): uma coluna */
 .hero {
-  padding: 4rem 0 3rem;
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  padding: 3rem 0;
 }
 
-.name {
+.title {
   margin: 0;
-  /* clamp(mínimo, ideal, máximo): o tamanho se adapta à largura da tela */
-  font-size: clamp(2.5rem, 8vw, 4rem);
-  line-height: 1.1;
-}
-
-.role {
-  margin: 0.5rem 0 1rem;
-  font-size: 1.25rem;
-  color: var(--color-accent);
+  /* clamp(mínimo, ideal, máximo): o tamanho acompanha a tela */
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.15;
 }
 
 .summary {
-  max-width: 55ch; /* limita a linha a ~55 caracteres: leitura mais confortável */
-  margin: 0;
+  max-width: 45ch;
+  margin: 1rem 0;
   color: var(--color-muted);
 }
 
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: 1.5rem;
+.location {
+  margin: 0 0 1.5rem;
+  color: var(--color-muted);
 }
 
-.primary,
-.secondary {
-  padding: 0.7rem 1.2rem;
-  font-weight: 600;
-  text-decoration: none;
-  border-radius: var(--radius);
+/* Foto com formato orgânico */
+.photo {
+  display: block;
+  width: min(70vw, 260px);
+  aspect-ratio: 1; /* mantém quadrada */
+  margin: 0 auto;
+  object-fit: cover; /* corta sem distorcer */
+  border: 3px solid var(--color-text);
+  /* 4 raios horizontais / 4 verticais = forma de "blob" */
+  border-radius: 60% 40% 55% 45% / 55% 45% 60% 40%;
 }
 
-/* Botão principal: preenchido */
-.primary {
-  background-color: var(--color-accent);
-  color: var(--color-bg);
-}
+/* Tablet e desktop (a partir de 768px): duas colunas */
+@media (min-width: 768px) {
+  .hero {
+    grid-template-columns: 1.2fr 1fr;
+    padding: 5rem 0;
+  }
 
-/* Botão secundário: só contorno */
-.secondary {
-  color: var(--color-text);
-  border: 1px solid var(--color-border);
+  .photo {
+    width: 100%;
+    max-width: 320px;
+  }
 }

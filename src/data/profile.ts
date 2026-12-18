@@ -3,6 +3,8 @@ import type { Profile } from "../types/profile";
 export const profile: Profile = {
   name: "Lucas",
   role: "Desenvolvedor React",
+  location: "São Caetano do Sul, São Paulo",
+  photo: "https://github.com/LucasTheodorodev.png",
   summary: "Estou construindo minha carreira com React, TypeScript e Node.js.",
   about:
     "Sou desenvolvedor em formação, focado em React e TypeScript. " +

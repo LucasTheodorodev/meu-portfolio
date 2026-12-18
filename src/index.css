@@ -47,6 +47,33 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Tema claro (padrão) */
+:root {
+  --color-bg: #ffffff;
+  --color-surface: #f5f6f8;
+  --color-border: #e3e5ea;
+  --color-text: #111111;
+  --color-muted: #5b6170;
+  --color-accent: #2f5bea; /* azul mais escuro: bom contraste no fundo claro */
+
+  --radius: 12px;
+  --max-width: 960px;
+
+  color-scheme: light; /* barras de rolagem e campos seguem o tema */
+}
+
+/* Tema escuro: só sobrescreve as cores */
+:root[data-theme="dark"] {
+  --color-bg: #16171d;
+  --color-surface: #1f2029;
+  --color-border: #2e303a;
+  --color-text: #f3f4f6;
+  --color-muted: #9ca3af;
+  --color-accent: #8ab4ff; /* azul claro: bom contraste no fundo escuro */
+
+  color-scheme: dark;
+}
+
 /* Respeita quem prefere menos animação (acessibilidade) */
 @media (prefers-reduced-motion: reduce) {
   html {
