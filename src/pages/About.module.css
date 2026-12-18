@@ -1,0 +1,23 @@
+/* Coluna de leitura: blocos empilhados com espaço entre eles */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 70ch; /* ~70 caracteres por linha: leitura confortável */
+}
+
+/* Primeiro bloco: a "apresentação", em destaque */
+.lead {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.5;
+  border-left: 4px solid var(--color-accent); /* barra lateral colorida */
+}
+
+/* Demais blocos: texto de apoio, em cor mais suave */
+.text {
+  margin: 0;
+  color: var(--color-muted);
+}
