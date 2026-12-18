@@ -1,5 +1,5 @@
 import type { Profile } from "../types/profile";
-import photo from "../assets/profile.webp";
+import photo from "../assets/profile.jpg";
 
 export const profile: Profile = {
   name: "Lucas",
