@@ -1,52 +1,3 @@
-/* Variáveis globais: mude a aparência do site inteiro mexendo só aqui */
-:root {
-  --color-bg: #16171d;
-  --color-surface: #1f2029;
-  --color-border: #2e303a;
-  --color-text: #f3f4f6;
-  --color-muted: #9ca3af;
-  --color-accent: #8ab4ff;
-
-  --radius: 12px;
-  --max-width: 960px;
-}
-
-/* Reset: padding e borda passam a contar dentro da largura do elemento */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: system-ui, sans-serif;
-  background-color: var(--color-bg);
-  color: var(--color-text);
-  line-height: 1.6;
-}
-
-/* Centraliza o conteúdo e limita a largura em telas grandes */
-main {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 2rem 1rem; /* 1rem nas laterais evita colar na borda no celular */
-}
-
-/* Links legíveis no fundo escuro */
-a {
-  color: var(--color-accent);
-}
-
-a:hover {
-  text-decoration: none;
-}
-
-/* Rolagem suave ao clicar nos links do menu */
-html {
-  scroll-behavior: smooth;
-}
-
 /* Tema claro (padrão) */
 :root {
   --color-bg: #ffffff;
@@ -54,12 +5,15 @@ html {
   --color-border: #e3e5ea;
   --color-text: #111111;
   --color-muted: #5b6170;
-  --color-accent: #2f5bea; /* azul mais escuro: bom contraste no fundo claro */
+  --color-accent: #2f5bea;
+
+  --font-heading: "Poppins", system-ui, sans-serif;
+  --font-body: "Mulish", system-ui, sans-serif;
 
   --radius: 12px;
   --max-width: 960px;
 
-  color-scheme: light; /* barras de rolagem e campos seguem o tema */
+  color-scheme: light;
 }
 
 /* Tema escuro: só sobrescreve as cores */
@@ -69,14 +23,47 @@ html {
   --color-border: #2e303a;
   --color-text: #f3f4f6;
   --color-muted: #9ca3af;
-  --color-accent: #8ab4ff; /* azul claro: bom contraste no fundo escuro */
+  --color-accent: #8ab4ff;
 
   color-scheme: dark;
 }
 
-/* Respeita quem prefere menos animação (acessibilidade) */
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Tamanho base: 112.5% de 16px = 18px. Tudo em "rem" escala junto */
+html {
+  font-size: 112.5%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+a:hover {
+  text-decoration: none;
 }
