@@ -14,7 +14,7 @@ export function Hero() {
         </h1>
 
         <p className={styles.summary}>
-          Olá, eu sou {profile.name}. {profile.summary}
+          Olá, eu sou o {profile.name}. {profile.summary}
         </p>
         <p className={styles.location}>📍 {profile.location}</p>
 

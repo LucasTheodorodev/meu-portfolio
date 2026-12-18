@@ -5,7 +5,7 @@ export const profile: Profile = {
   role: "Desenvolvedor React",
   location: "São Caetano do Sul, São Paulo",
   photo: "https://github.com/LucasTheodorodev.png",
-  summary: "Estou construindo minha carreira com React, TypeScript e Node.js.",
+  summary: "Desenvolvedor Full Stack | React.js | Next.js | Typescript | Node.js",
   about:
     "Sou desenvolvedor em formação, focado em React e TypeScript. " +
     "Estou aprendendo Node.js e PostgreSQL para construir aplicações completas, " +
