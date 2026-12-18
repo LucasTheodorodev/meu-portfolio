@@ -49,3 +49,9 @@
 .dot {
   color: var(--color-accent);
 }
+
+/* Destaca o item da página atual */
+.active {
+  color: var(--color-text);
+  font-weight: 600;
+}

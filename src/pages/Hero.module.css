@@ -8,9 +8,31 @@
 
 .title {
   margin: 0;
-  /* clamp(mínimo, ideal, máximo): o tamanho acompanha a tela */
-  font-size: clamp(2rem, 6vw, 3rem);
-  line-height: 1.15;
+  font-size: clamp(2.5rem, 7vw, 3.75rem);
+  line-height: 1.1;
+  text-wrap: balance; /* evita palavra ou ícone sozinho na última linha */
+}
+
+.reactLogo {
+  width: 0.85em; /* "em" acompanha o tamanho do título */
+  height: 0.85em;
+  margin-left: 0.1em;
+  vertical-align: -0.08em;
+  color: #61dafb; /* azul oficial do React */
+  animation: spin 20s linear infinite; /* giro lento (opcional) */
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Respeita quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  .reactLogo {
+    animation: none;
+  }
 }
 
 .summary {

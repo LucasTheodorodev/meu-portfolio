@@ -1,20 +1,20 @@
-import { Header } from "./components/Header";
-import { Hero } from "./sections/Hero";
-import { About } from "./sections/About";
-import { Projects } from "./sections/Projects";
-import { Contact } from "./sections/Contact";
+import { Route, Routes } from "react-router";
+import { Layout } from "./components/Layout";
+import { About } from "./pages/About";
+import { Contact } from "./pages/Contact";
+import { Home } from "./pages/Home";
+import { Projects } from "./pages/Projects";
 
 export default function App() {
   return (
-    <>
-      {/* O Header fica fora do <main> para ocupar a largura toda */}
-      <Header />
-      <main>
-        <Hero />
-        <About />
-        <Projects />
-        <Contact />
-      </main>
-    </>
+    <Routes>
+      {/* Todas as páginas filhas usam o mesmo Layout */}
+      <Route element={<Layout />}>
+        <Route index element={<Home />} />
+        <Route path="sobre" element={<About />} />
+        <Route path="projetos" element={<Projects />} />
+        <Route path="contato" element={<Contact />} />
+      </Route>
+    </Routes>
   );
 }

@@ -1,10 +1,8 @@
 .section {
-  padding: 3rem 0;
-  border-top: 1px solid var(--color-border);
-  scroll-margin-top: 4rem; /* deixa espaço para o cabeçalho fixo */
+  padding: 2rem 0 3rem;
 }
 
 .title {
   margin: 0 0 1.5rem;
-  font-size: 1.5rem;
+  font-size: clamp(2rem, 5vw, 2.5rem);
 }

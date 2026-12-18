@@ -1,26 +1,34 @@
+import { Link, NavLink } from "react-router";
 import { navItems } from "../data/navigation";
 import { profile } from "../data/profile";
 import { ThemeToggle } from "./ThemeToggle";
 import styles from "./Header.module.css";
 
-// Responsabilidade única: cabeçalho com logo, menu e botão de tema
 export function Header() {
   return (
     <header className={styles.header}>
       <div className={styles.container}>
-        <a href="#top" className={styles.logo}>
+        {/* Link navega sem recarregar a página */}
+        <Link to="/" className={styles.logo}>
           {profile.name}
           <span className={styles.dot}>.dev</span>
-        </a>
+        </Link>
 
         <div className={styles.actions}>
           <nav aria-label="Navegação principal">
             <ul className={styles.list}>
               {navItems.map((item) => (
-                <li key={item.href}>
-                  <a href={item.href} className={styles.link}>
+                <li key={item.to}>
+                  {/* NavLink informa se o link está ativo (a página atual) */}
+                  <NavLink
+                    to={item.to}
+                    end={item.to === "/"} // "/" só é ativo na home, não em todas
+                    className={({ isActive }) =>
+                      isActive ? `${styles.link} ${styles.active}` : styles.link
+                    }
+                  >
                     {item.label}
-                  </a>
+                  </NavLink>
                 </li>
               ))}
             </ul>
