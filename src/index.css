@@ -67,3 +67,23 @@ a {
 a:hover {
   text-decoration: none;
 }
+
+/* Brilhos decorativos no fundo, usando a cor de destaque do tema */
+body::before {
+  content: "";
+  position: fixed; /* fica parado enquanto a página rola */
+  inset: 0; /* ocupa a tela toda */
+  z-index: -1; /* atrás de todo o conteúdo */
+  pointer-events: none; /* não atrapalha cliques */
+  background:
+    radial-gradient(
+      600px circle at 10% 15%,
+      color-mix(in srgb, var(--color-accent) 16%, transparent),
+      transparent 60%
+    ),
+    radial-gradient(
+      500px circle at 90% 85%,
+      color-mix(in srgb, var(--color-accent) 10%, transparent),
+      transparent 60%
+    );
+}

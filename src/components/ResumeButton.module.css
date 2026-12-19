@@ -1,0 +1,20 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.2; /* controla a altura do botão */
+  text-decoration: none;
+  /* Mesma cor dos ícones: fundo = cor do texto do tema, texto = cor do fundo do tema */
+  color: var(--color-bg);
+  background-color: var(--color-text);
+  border-radius: 999px; /* formato de pílula */
+  transition: background-color 0.2s;
+}
+
+/* No hover, usa a cor de destaque, igual aos ícones sociais */
+.button:hover {
+  background-color: var(--color-accent);
+}

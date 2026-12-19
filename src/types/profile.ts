@@ -7,5 +7,6 @@ export interface Profile {
   photo: string; // novo: caminho ou URL da foto
   githubUrl: string;
   linkedinUrl: string;
+  resumeUrl: string; // caminho do currículo em PDF
   email: string;
 }

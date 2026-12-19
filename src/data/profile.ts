@@ -18,5 +18,6 @@ export const profile: Profile = {
   ],
   githubUrl: "https://github.com/LucasTheodorodev",
   linkedinUrl: "https://www.linkedin.com/in/lucas-theodoro-ribas/",
+  resumeUrl: "/curriculo-lucas.pdf",
   email: "theodoro.lucas@yahoo.com.br",
 };

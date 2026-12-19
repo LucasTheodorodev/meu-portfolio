@@ -14,12 +14,12 @@
 }
 
 .reactLogo {
-  width: 0.85em; /* "em" acompanha o tamanho do título */
+  width: 0.85em;
   height: 0.85em;
   margin-left: 0.1em;
   vertical-align: -0.08em;
-  color: #61dafb; /* azul oficial do React */
-  animation: spin 20s linear infinite; /* giro lento (opcional) */
+  color: #61dafb;
+  animation: spin 20s linear infinite;
 }
 
 @keyframes spin {
@@ -46,15 +46,23 @@
   color: var(--color-muted);
 }
 
+/* Linha com ícones sociais + botão do currículo */
+.actions {
+  display: flex;
+  flex-wrap: wrap; /* no celular, o botão desce se não couber */
+  align-items: center;
+  gap: 1.25rem;
+}
+
 /* Foto com formato orgânico */
 .photo {
   display: block;
   width: min(70vw, 260px);
-  aspect-ratio: 1; /* mantém quadrada */
+  aspect-ratio: 1;
   margin: 0 auto;
-  object-fit: cover; /* corta sem distorcer */
+  object-fit: cover;
+  object-position: center top;
   border: 3px solid var(--color-text);
-  /* 4 raios horizontais / 4 verticais = forma de "blob" */
   border-radius: 60% 40% 55% 45% / 55% 45% 60% 40%;
 }
 

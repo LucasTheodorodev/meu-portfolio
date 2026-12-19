@@ -1,8 +1,15 @@
 .header {
-  position: sticky; /* fica fixo no topo ao rolar a página */
+  position: sticky;
   top: 0;
   z-index: 10;
-  background-color: var(--color-bg);
+  background-color: transparent; /* no topo: o brilho do fundo aparece por inteiro */
+  transition: background-color 0.2s;
+}
+
+/* Depois de rolar: fundo translúcido com desfoque, para o menu continuar legível */
+.scrolled {
+  background-color: color-mix(in srgb, var(--color-bg) 80%, transparent);
+  backdrop-filter: blur(8px);
 }
 
 .container {

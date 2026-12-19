@@ -6,8 +6,7 @@ import styles from "./SocialLinks.module.css";
 export function SocialLinks() {
   return (
     <ul className={styles.list}>
-      <li>
-        {/* aria-label: leitores de tela precisam de texto, já que o link só tem ícone */}
+      <li className={styles.item}>
         <a
           href={profile.linkedinUrl}
           target="_blank"
@@ -18,7 +17,7 @@ export function SocialLinks() {
           <FaLinkedin size={28} />
         </a>
       </li>
-      <li>
+      <li className={styles.item}>
         <a
           href={profile.githubUrl}
           target="_blank"
