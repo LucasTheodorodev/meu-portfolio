@@ -6,21 +6,40 @@ import {
   FaNodeJs,
   FaReact,
 } from "react-icons/fa";
-import { SiNextdotjs, SiPostgresql, SiTypescript } from "react-icons/si";
-import { SiBootstrap } from "react-icons/si";
+import {
+  SiBootstrap,
+  SiNextdotjs,
+  SiPostgresql,
+  SiTypescript,
+  SiVite,
+} from "react-icons/si";
 import type { Tech } from "../types/tech";
 
-// Liste só o que você consegue explicar em uma entrevista
+// Catálogo único: os projetos escolhem daqui (ex.: tech.react)
+export const tech = {
+  html: { name: "HTML5", icon: FaHtml5, color: "#e34f26" },
+  css: { name: "CSS3", icon: FaCss3Alt, color: "#1572b6" },
+  javascript: { name: "JavaScript", icon: FaJs, color: "#f7df1e" },
+  typescript: { name: "TypeScript", icon: SiTypescript, color: "#3178c6" },
+  react: { name: "React", icon: FaReact, color: "#61dafb" },
+  nextjs: { name: "Next.js", icon: SiNextdotjs, color: "var(--color-text)" },
+  bootstrap: { name: "Bootstrap", icon: SiBootstrap, color: "#7952b3" },
+  node: { name: "Node.js", icon: FaNodeJs, color: "#5fa04e" },
+  postgres: { name: "PostgreSQL", icon: SiPostgresql, color: "#4169e1" },
+  git: { name: "Git", icon: FaGitAlt, color: "#f05032" },
+  vite: { name: "Vite", icon: SiVite, color: "#646cff" },
+} satisfies Record<string, Tech>;
+
+// Seleção e ordem exibidas na faixa "Minha Stack" da Home
 export const techStack: Tech[] = [
-  { name: "HTML5", icon: FaHtml5, color: "#e34f26" },
-  { name: "CSS3", icon: FaCss3Alt, color: "#1572b6" },
-  { name: "JavaScript", icon: FaJs, color: "#f7df1e" },
-  { name: "TypeScript", icon: SiTypescript, color: "#3178c6" },
-  { name: "React", icon: FaReact, color: "#61dafb" },
-  // Next.js é preto: usa a cor do texto do tema para aparecer nos dois temas
-  { name: "Next.js", icon: SiNextdotjs, color: "var(--color-text)" },
-  { name: "Bootstrap", icon: SiBootstrap, color: "#7952b3" },
-  { name: "Node.js", icon: FaNodeJs, color: "#5fa04e" },
-  { name: "PostgreSQL", icon: SiPostgresql, color: "#4169e1" },
-  { name: "Git", icon: FaGitAlt, color: "#f05032" },
+  tech.html,
+  tech.css,
+  tech.javascript,
+  tech.typescript,
+  tech.react,
+  tech.nextjs,
+  tech.bootstrap,
+  tech.node,
+  tech.postgres,
+  tech.git,
 ];

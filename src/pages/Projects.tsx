@@ -1,16 +1,19 @@
-import { Section } from "../components/Section";
 import { ProjectCard } from "../components/ProjectCard";
+import { Section } from "../components/Section";
 import { projects } from "../data/projects";
 import styles from "./Projects.module.css";
 
 export function Projects() {
   return (
-    <Section id="projects" title="Projetos">
-      <div className={styles.grid}>
+    <Section id="projects" title="Projetos em Destaque">
+      {/* ul/li: é uma lista de projetos, o que ajuda leitores de tela */}
+      <ul className={styles.grid}>
         {projects.map((project) => (
-          <ProjectCard key={project.id} project={project} />
+          <li key={project.id}>
+            <ProjectCard project={project} />
+          </li>
         ))}
-      </div>
+      </ul>
     </Section>
   );
 }
