@@ -41,3 +41,31 @@
 .repo:focus-visible {
   color: var(--color-accent);
 }
+
+/* Área do botão "Mais projetos", centralizada abaixo dos cards */
+.more {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.5rem;
+}
+
+.moreLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  color: var(--color-text);
+  border: 1.5px solid var(--color-text);
+  border-radius: 999px; /* formato de pílula, igual ao botão do currículo */
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.moreLink:hover,
+.moreLink:focus-visible {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}

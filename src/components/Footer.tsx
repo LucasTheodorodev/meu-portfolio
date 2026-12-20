@@ -7,8 +7,9 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer>
-      <div className={styles.container}>
+    <footer className={styles.footer}>
+      {/* A caixa com borda leve envolve o texto */}
+      <div className={styles.box}>
         <p className={styles.copy}>
           © {year} {profile.name}. Todos os direitos reservados.
         </p>
