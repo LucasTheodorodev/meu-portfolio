@@ -1,11 +1,17 @@
-/* Base (celular): uma coluna, um bloco embaixo do outro */
+/* Base (celular): uma coluna */
 .layout {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.5rem;
 }
 
-/* Apresentação em destaque, com a barra colorida à esquerda */
+/* Coluna da esquerda: texto de apresentação e, abaixo, a imagem */
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
 .lead {
   margin: 0;
   padding-left: 1.25rem;
@@ -15,13 +21,23 @@
   border-left: 4px solid var(--color-accent);
 }
 
+.illustration {
+  display: block;
+  align-self: center; /* antes: flex-start. Centraliza a imagem na coluna */
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 12rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
 .text {
   display: flex;
   flex-direction: column;
   gap: 1rem;
 }
 
-/* "p" aqui vale só para os parágrafos dentro de .text (CSS Modules isola o escopo) */
 .text p {
   margin: 0;
   color: var(--color-muted);
@@ -30,8 +46,8 @@
 /* Telas largas (a partir de 900px): duas colunas lado a lado */
 @media (min-width: 900px) {
   .layout {
-    grid-template-columns: 1fr 1.15fr; /* a coluna dos parágrafos é um pouco maior */
+    grid-template-columns: 1fr 1.15fr;
     gap: 3rem;
-    align-items: start; /* as duas colunas começam alinhadas pelo topo */
+    align-items: start;
   }
 }
