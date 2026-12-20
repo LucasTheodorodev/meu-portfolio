@@ -109,3 +109,17 @@
     transform: none;
   }
 }
+
+/* Expansão ao passar o mouse (ou focar com o teclado) */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card:hover,
+  .card:focus-visible {
+    z-index: 3; /* o card ampliado fica por cima dos vizinhos */
+    transform: scale(1.05); /* cresce 5% */
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+  }
+}

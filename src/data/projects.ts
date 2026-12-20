@@ -21,7 +21,8 @@ export const projects: Project[] = [
     image: bikcraftImage,
     description: "Descrição do projeto 2.",
     technologies: [tech.html, tech.css, tech.javascript],
-    repoUrl: "https://lucastheodorodev.github.io/Bikcraft-full/",
+    repoUrl: "https://github.com/LucasTheodorodev/Bikcraft-full",
+    liveUrl: "https://lucastheodorodev.github.io/Bikcraft-full/",
   },
   {
     id: 3,
@@ -29,6 +30,7 @@ export const projects: Project[] = [
     image: sealImage,
     description: "Descrição do projeto 3.",
     technologies: [tech.html, tech.css],
-    repoUrl: "https://lucastheodorodev.github.io/ProjetoPratico/",
+    repoUrl: "https://github.com/LucasTheodorodev/ProjetoPratico",
+    liveUrl: "https://lucastheodorodev.github.io/ProjetoPratico/",
   },
 ];

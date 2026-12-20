@@ -12,6 +12,8 @@
 
   --radius: 12px;
   --max-width: 1200px;
+  --glow-1: 32%; /* intensidade do brilho superior esquerdo */
+  --glow-2: 22%; /* intensidade do brilho inferior direito */
 
   color-scheme: light;
 }
@@ -24,6 +26,8 @@
   --color-text: #f3f4f6;
   --color-muted: #9ca3af;
   --color-accent: #8ab4ff;
+  --glow-1: 16%;
+  --glow-2: 10%;
 
   color-scheme: dark;
 }
@@ -68,22 +72,22 @@ a:hover {
   text-decoration: none;
 }
 
-/* Brilhos decorativos no fundo, usando a cor de destaque do tema */
+/* Brilhos decorativos no fundo, com intensidade definida por tema */
 body::before {
   content: "";
-  position: fixed; /* fica parado enquanto a página rola */
-  inset: 0; /* ocupa a tela toda */
-  z-index: -1; /* atrás de todo o conteúdo */
-  pointer-events: none; /* não atrapalha cliques */
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background:
     radial-gradient(
       600px circle at 10% 15%,
-      color-mix(in srgb, var(--color-accent) 16%, transparent),
+      color-mix(in srgb, var(--color-accent) var(--glow-1), transparent),
       transparent 60%
     ),
     radial-gradient(
       500px circle at 90% 85%,
-      color-mix(in srgb, var(--color-accent) 10%, transparent),
+      color-mix(in srgb, var(--color-accent) var(--glow-2), transparent),
       transparent 60%
     );
 }

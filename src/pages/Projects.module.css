@@ -22,3 +22,22 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* Linha sob o card: ocupa a largura toda e centraliza o ícone */
+.actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.25rem; /* folga para o card crescer no hover sem encostar */
+}
+
+.repo {
+  display: flex;
+  padding: 0.25rem; /* área de clique um pouco maior que o ícone */
+  color: var(--color-text);
+  transition: color 0.2s;
+}
+
+.repo:hover,
+.repo:focus-visible {
+  color: var(--color-accent);
+}
