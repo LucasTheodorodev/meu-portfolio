@@ -2,8 +2,12 @@ import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { profile } from "../data/profile";
 import styles from "./SocialLinks.module.css";
 
-// Responsabilidade única: ícones de redes sociais
-export function SocialLinks() {
+interface SocialLinksProps {
+  size?: number; // "?" = opcional
+}
+
+// size = 28: valor padrão quando ninguém informar (Hero continua igual)
+export function SocialLinks({ size = 28 }: SocialLinksProps) {
   return (
     <ul className={styles.list}>
       <li className={styles.item}>
@@ -14,7 +18,7 @@ export function SocialLinks() {
           aria-label="LinkedIn"
           className={styles.link}
         >
-          <FaLinkedin size={28} />
+          <FaLinkedin size={size} />
         </a>
       </li>
       <li className={styles.item}>
@@ -25,7 +29,7 @@ export function SocialLinks() {
           aria-label="GitHub"
           className={styles.link}
         >
-          <FaGithub size={28} />
+          <FaGithub size={size} />
         </a>
       </li>
     </ul>

@@ -1,0 +1,18 @@
+/* Coluna centralizada: as duas linhas ficam no meio da página */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centraliza na horizontal */
+  gap: 0.25rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2rem 1rem; /* um pouco mais de respiro em cima e embaixo */
+  text-align: center; /* centraliza o texto caso quebre em duas linhas no celular */
+}
+
+.copy,
+.made {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
