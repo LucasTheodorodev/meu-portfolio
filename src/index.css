@@ -91,3 +91,36 @@ body::before {
       transparent 60%
     );
 }
+
+/* Animação de entrada: o conteúdo sobe e aparece suavemente */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* "backwards": o elemento fica invisível durante o atraso e, ao terminar,
+   volta ao estilo normal (assim não atrapalha efeitos de hover) */
+.reveal {
+  animation: fade-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+/* Versão só com fade, para cabeçalho e rodapé */
+.fade {
+  animation: fade-in 0.7s ease backwards;
+}
+
+/* Quem prefere menos movimento vê o conteúdo direto, sem animação */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .fade {
+    animation: none;
+  }
+}

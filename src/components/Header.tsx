@@ -11,8 +11,8 @@ export function Header() {
   return (
     // Quando rolado, acrescenta a classe "scrolled" (fundo desfocado)
     <header
-      className={scrolled ? `${styles.header} ${styles.scrolled}` : styles.header}
-    >
+  className={`${styles.header} ${scrolled ? styles.scrolled : ""} fade`}
+>
       <div className={styles.container}>
         <Link to="/" className={styles.logo}>
           {profile.name}

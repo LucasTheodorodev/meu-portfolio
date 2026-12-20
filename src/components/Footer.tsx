@@ -1,5 +1,6 @@
 import { profile } from "../data/profile";
 import styles from "./Footer.module.css";
+import { revealDelay } from "../utils/reveal";
 
 // Responsabilidade única: rodapé do site
 export function Footer() {
@@ -7,7 +8,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className={styles.footer}>
+    <footer className={`${styles.footer} fade`} style={revealDelay(6)}>
       {/* A caixa com borda leve envolve o texto */}
       <div className={styles.box}>
         <p className={styles.copy}>

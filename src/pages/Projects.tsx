@@ -4,17 +4,18 @@ import { ProjectCard } from "../components/ProjectCard";
 import { Section } from "../components/Section";
 import { profile } from "../data/profile";
 import { projects } from "../data/projects";
+import { revealDelay } from "../utils/reveal";
 import styles from "./Projects.module.css";
 
 export function Projects() {
-  // Página com a lista de repositórios, montada a partir do perfil
   const reposUrl = `${profile.githubUrl}?tab=repositories`;
 
   return (
     <Section id="projects" title="Projetos em Destaque">
       <ul className={styles.grid}>
-        {projects.map((project) => (
-          <li key={project.id}>
+        {projects.map((project, index) => (
+          // A animação fica no <li> (card + ícone entram juntos)
+          <li key={project.id} className="reveal" style={revealDelay(1 + index)}>
             <ProjectCard project={project} />
 
             <div className={styles.actions}>
@@ -33,8 +34,10 @@ export function Projects() {
         ))}
       </ul>
 
-      {/* Botão para a lista completa de repositórios */}
-      <div className={styles.more}>
+      <div
+        className={`${styles.more} reveal`}
+        style={revealDelay(projects.length + 1)}
+      >
         <a
           href={reposUrl}
           target="_blank"

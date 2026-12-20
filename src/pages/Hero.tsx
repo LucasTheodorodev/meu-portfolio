@@ -2,24 +2,26 @@ import { FaReact } from "react-icons/fa";
 import { ResumeButton } from "../components/ResumeButton";
 import { SocialLinks } from "../components/SocialLinks";
 import { profile } from "../data/profile";
+import { revealDelay } from "../utils/reveal";
 import styles from "./Hero.module.css";
 
 export function Hero() {
   return (
     <section className={styles.hero}>
       <div>
-        <h1 className={styles.title}>
+        <h1 className={`${styles.title} reveal`}>
           {profile.role}{" "}
           <FaReact className={styles.reactLogo} aria-hidden="true" />
         </h1>
 
-        <p className={styles.summary}>
+        <p className={`${styles.summary} reveal`} style={revealDelay(1)}>
           Olá, eu sou {profile.name}. {profile.summary}
         </p>
-        <p className={styles.location}>📍 {profile.location}</p>
+        <p className={`${styles.location} reveal`} style={revealDelay(2)}>
+          📍 {profile.location}
+        </p>
 
-        {/* Ícones sociais e botão na mesma linha */}
-        <div className={styles.actions}>
+        <div className={`${styles.actions} reveal`} style={revealDelay(3)}>
           <SocialLinks />
           <ResumeButton />
         </div>
@@ -30,7 +32,8 @@ export function Hero() {
         alt={`Foto de ${profile.name}`}
         width={320}
         height={320}
-        className={styles.photo}
+        className={`${styles.photo} reveal`}
+        style={revealDelay(2)}
       />
     </section>
   );

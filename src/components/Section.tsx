@@ -10,7 +10,7 @@ interface SectionProps {
 export function Section({ id, title, children }: SectionProps) {
   return (
     <section id={id} className={styles.section}>
-      <h1 className={styles.title}>{title}</h1>
+      <h1 className={`${styles.title} reveal`}>{title}</h1>
       {children}
     </section>
   );

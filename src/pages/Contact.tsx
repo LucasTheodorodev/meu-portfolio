@@ -1,10 +1,12 @@
 import { Section } from "../components/Section";
 import { profile } from "../data/profile";
 import styles from "./Contact.module.css";
+import { revealDelay } from "../utils/reveal";
 
 export function Contact() {
   return (
     <Section id="contact" title="Contato">
+      <ul className={`${styles.list} reveal`} style={revealDelay(1)}></ul>
       <ul className={styles.list}>
         <li>
           <a href={profile.githubUrl} target="_blank" rel="noreferrer">
