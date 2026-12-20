@@ -8,15 +8,15 @@ export function About() {
 
   return (
     <Section id="about" title="Sobre mim">
-      <div className={styles.content}>
+      {/* O layout define as duas colunas: apresentação | demais parágrafos */}
+      <div className={styles.layout}>
         <p className={styles.lead}>{lead}</p>
 
-        {/* .map() cria um <p> para cada parágrafo restante */}
-        {rest.map((paragraph) => (
-          <p key={paragraph} className={styles.text}>
-            {paragraph}
-          </p>
-        ))}
+        <div className={styles.text}>
+          {rest.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
       </div>
     </Section>
   );
